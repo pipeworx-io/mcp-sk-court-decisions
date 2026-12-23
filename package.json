@@ -1,0 +1,33 @@
+{
+  "name": "@pipeworx/mcp-sk-court-decisions",
+  "version": "0.1.0",
+  "description": "sk-court-decisions: Slovak court decisions published by the Ministry of Justice (InfoSud). Live reads only; nothing is stored or indexed here.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./tools.json": "./tools.json",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "mcp-sk-court-decisions": "bin/cli.js"
+  },
+  "files": ["bin/", "lib/", "tools.json", "server.json"],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["mcp", "mcp-server", "model-context-protocol", "pipeworx", "sk-court-decisions"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pipeworx-io/mcp-sk-court-decisions.git"
+  },
+  "mcpName": "io.github.pipeworx-io/sk-court-decisions",
+  "pipeworx": {
+    "mode": "gateway",
+    "slug": "sk-court-decisions",
+    "gatewaySlug": "sk-court-decisions",
+    "sourceHash": "v1-f30273594ef2c0e655cef62158657b1057b622e90ec32f7f7d97179e00ad89cc",
+    "sourceCommit": "5c5acf8f8fb29df2757b99163e55250248f9641c"
+  }
+}
